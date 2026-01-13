@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding= "UTF-8"?> 
+
+<?xml-stylesheet type="text/xsl" href="sample.xsl"?>
+
+<product> 
+
+<makeup> 
+
+<name> Cloud Blush</name> 
+<type>Blushon</type>
+<price> 1000 </price> 
+
+</makeup> 
+
+
+<makeup> 
+
+<name> Absidy</name> 
+<type>Compact Powder</type> 
+<price> 100000</price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> Skintific </name> 
+<type>Cushion foundation</type> 
+<price> 500 </price> 
+</makeup> 
+
+
+<makeup> 
+
+<name>uGlow Babe</name> 
+<type>Highlighter</type> 
+<price>2000</price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> BnB Liptint </name> 
+<type> Liptint</type> 
+<price>400 </price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> High Define Mascara </name> 
+<type> Mascara </type> 
+<price>600 </price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> Sleek Lash </name> 
+<type>Lash Curler</type> 
+<price> 100</price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> Idol Lashes </name> 
+<type> Elysa Lash Extension</type> 
+<price> 500 </price> 
+</makeup> 
+
+
+<makeup> 
+
+<name> Radiance tint </name> 
+<type> Foundation </type> 
+<price> 600 </price> 
+</makeup> 
+
+
+<makeup> 
+<name> Conceal it </name> 
+<type> Concealer</type> 
+<price> 500 </price> 
+</makeup> 
+
+<makeup> 
+<name> Grwm Creamy Concealer </name> 
+<type> Concealer</type> 
+<price> 500 </price> 
+</makeup> 
+
+<makeup> 
+<name>   Squad Concealer </name> 
+<type>Concealer</type> 
+<price> 500 </price> 
+</makeup> 
+
+
+<makeup> 
+<name>    Hello Glow </name> 
+<type>Highlighter</type> 
+<price> 700 </price> 
+</makeup> 
+
+<makeup> 
+<name>  Maybelline  </name> 
+<type>Foundation</type> 
+<price> 3000 </price> 
+</makeup> 
+
+<makeup> 
+<name>    Nars </name> 
+<type>Foundation</type> 
+<price> 5900 </price> 
+</makeup> 
+
+
+<makeup> 
+<name>Mac Matte Lipstick</name> 
+<type>Lipstick</type> 
+<price> 5000 </price> 
+</makeup> 
+
+
+<makeup> 
+<name>    BarenBliss Perfect Powder </name> 
+<type>Compact powder</type> 
+<price> 5000 </price> 
+</makeup> 
+
+
+<makeup> 
+<name>Dior Lipbalm</name> 
+<type> Lipbalm</type> 
+<price> 500 </price> 
+</makeup> 
+
+
+<makeup> 
+<name>    Vaseline lipcare </name> 
+<type>Lipbalm</type> 
+<price> 800 </price> 
+</makeup> 
+
+<makeup> 
+<name>  Strokes  </name> 
+<type> Makeup Brush</type> 
+<price> 1500 </price> 
+</makeup>
+
+
+</product>

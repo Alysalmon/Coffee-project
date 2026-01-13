@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <!-- Hot Drinks -->
+    <product>
+        <img>images/coffee.png</img>
+        <name>Espresso</name>
+        <category>Hot</category>
+        <description>A classic shot of rich, strong coffee, perfect for a quick energy boost.</description>
+        <amount>$2.50</amount>
+    </product>
+    <product>
+        <img>images/coffee2.png</img>
+        <name>Americano</name>
+        <category>Hot</category>
+        <description>A simple yet robust drink made by adding hot water to espresso.</description>
+        <amount>$3.00</amount>
+    </product>
+    <product>
+        <img>images/coffee3.png</img>
+        <name>Cappuccino</name>
+        <category>Hot</category>
+        <description>Espresso topped with steamed milk and foam for a creamy texture.</description>
+        <amount>$3.50</amount>
+    </product>
+    <product>
+        <img>images/coffee2.png</img>
+        <name>Latte</name>
+        <category>Hot</category>
+        <description>A smooth espresso drink with steamed milk and a thin layer of foam.</description>
+        <amount>$3.75</amount>
+    </product>
+    <product>
+        <img>images/coffee4.png</img>
+        <name>Mocha</name>
+        <category>Hot</category>
+        <description>A chocolate-infused espresso drink topped with whipped cream.</description>
+        <amount>$4.25</amount>
+    </product>
+
+    <!-- Cold Drinks -->
+    <product>
+        <img>images/iced1.png</img>
+        <name>Iced Latte</name>
+        <category>Cold</category>
+        <description>A refreshing blend of espresso, milk, and ice, perfect for warm days.</description>
+        <amount>$3.75</amount>
+    </product>
+    <product>
+        <img>images/iced2.png</img>
+        <name>Iced Americano</name>
+        <category>Cold</category>
+        <description>Espresso poured over ice and topped with cold water for a crisp, chilled flavor.</description>
+        <amount>$3.25</amount>
+    </product>
+    <product>
+        <img>images/iced3.png</img>
+        <name>Iced Mocha</name>
+        <category>Cold</category>
+        <description>A cold espresso drink blended with chocolate and milk, topped with whipped cream.</description>
+        <amount>$4.00</amount>
+    </product>
+    <product>
+        <img>images/iced4.png</img>
+        <name>Iced Caramel Latte</name>
+        <category>Cold</category>
+        <description>Espresso, milk, and ice combined with sweet caramel syrup.</description>
+        <amount>$4.25</amount>
+    </product>
+    <product>
+        <img>images/iced5.png</img>
+        <name>Iced Chai Latte</name>
+        <category>Cold</category>
+        <description>A spiced blend of chai tea and milk served chilled over ice.</description>
+        <amount>$4.00</amount>
+    </product>
+
+    <!-- Frappe Drinks -->
+    <product>
+        <img>images/frappe1.png</img>
+        <name>Caramel Frappe</name>
+        <category>Frappe</category>
+        <description>A creamy, frozen coffee drink with a rich caramel flavor.</description>
+        <amount>$4.00</amount>
+    </product>
+    <product>
+        <img>images/frappe2.png</img>
+        <name>Mocha Frappe</name>
+        <category>Frappe</category>
+        <description>A cold, blended drink with espresso, milk, and chocolate syrup.</description>
+        <amount>$4.50</amount>
+    </product>
+    <product>
+        <img>images/frappe3.png</img>
+        <name>Vanilla Frappe</name>
+        <category>Frappe</category>
+        <description>A smooth and sweet blend of coffee, vanilla, and ice.</description>
+        <amount>$4.25</amount>
+    </product>
+    <product>
+        <img>images/frappe4.png</img>
+        <name>Chocolate Frappe</name>
+        <category>Frappe</category>
+        <description>Frozen coffee blended with chocolate syrup and topped with whipped cream.</description>
+        <amount>$4.50</amount>
+    </product>
+    <product>
+        <img>images/coffee2.png</img>
+        <name>Strawberry Frappe</name>
+        <category>Frappe</category>
+        <description>A refreshing frozen drink made with strawberries and coffee.</description>
+        <amount>$4.00</amount>
+    </product>
+
+    <!-- Pastry Products -->
+    <product>
+        <img>images/pastry1.png</img>
+        <name>Croissant</name>
+        <category>Pastry</category>
+        <description>A flaky, buttery pastry perfect for pairing with coffee.</description>
+        <amount>$2.75</amount>
+    </product>
+    <product>
+        <img>images/pastry2.png</img>
+        <name>Blueberry Muffin</name>
+        <category>Pastry</category>
+        <description>A soft and moist muffin packed with fresh blueberries.</description>
+        <amount>$3.00</amount>
+    </product>
+    <product>
+        <img>images/pastry3.png</img>
+        <name>Chocolate Chip Cookie</name>
+        <category>Pastry</category>
+        <description>A classic, chewy cookie loaded with chocolate chips.</description>
+        <amount>$2.50</amount>
+    </product>
+    <product>
+        <img>images/pastry4.png</img>
+        <name>Cinnamon Roll</name>
+        <category>Pastry</category>
+        <description>A warm, sweet roll with cinnamon swirls and icing.</description>
+        <amount>$3.50</amount>
+    </product>
+    <product>
+        <img>images/pastry5.png</img>
+        <name>Apple Danish</name>
+        <category>Pastry</category>
+        <description>A delicious pastry filled with sweet apple filling and topped with glaze.</description>
+        <amount>$3.25</amount>
+    </product>
+</products>

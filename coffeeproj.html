@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .product {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px;
+            display: inline-block;
+            width: 250px;
+        }
+        img {
+            width: 100%;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Coffee Menu</h1>
+    <div id="products"></div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch('coffee.xml')
+                .then(response => response.text())
+                .then(data => {
+                    let parser = new DOMParser();
+                    let xml = parser.parseFromString(data, "text/xml");
+                    let products = xml.getElementsByTagName("product");
+                    let output = "";
+                    
+                    for (let i = 0; i < products.length; i++) {
+                        let img = products[i].getElementsByTagName("img")[0].textContent;
+                        let name = products[i].getElementsByTagName("name")[0].textContent;
+                        let category = products[i].getElementsByTagName("category")[0].textContent;
+                        let description = products[i].getElementsByTagName("description")[0].textContent;
+                        
+                        output += `
+                            <div class="product">
+                                <img src="${img}" alt="${name}">
+                                <h2>${name}</h2>
+                                <p><strong>Category:</strong> ${category}</p>
+                                <p>${description}</p>
+                            </div>
+                        `;
+                    }
+                    document.getElementById("products").innerHTML = output;
+                })
+                .catch(error => console.log("Error loading XML file: ", error));
+        });
+    </script>
+</body>
+</html>
